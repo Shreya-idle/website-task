@@ -1,0 +1,156 @@
+Karo Pitch – Intern Assignment
+Organization: KaroStartup
+Project: Design a Demo Website for Karo Pitch
+https://www.instagram.com/karopitch/
+
+Background
+Over the past 5 years, KaroStartup has built one of India’s largest startup storytelling platforms, sharing thousands of founder journeys and inspiring entrepreneurs across the country.
+Now we are launching a new initiative called Karo Pitch.
+Karo Pitch is designed to become a platform where early-stage founders from across India — especially from Tier-2, Tier-3 cities and Bharat — can pitch their businesses directly to investors.
+Many founders are building real businesses in categories like:
+D2C brands
+MSMEs
+Consumer startups
+Manufacturing businesses
+Tech startups
+But they struggle to access investors, mentorship, and visibility.
+Karo Pitch aims to bridge this gap by creating a structured pitch platform similar to a closed-room investor pitch event, where selected startups present their businesses in front of investors.
+The long-term vision is to build India’s most accessible startup discovery and funding platform for Bharat entrepreneurs.
+
+Assignment Objective
+Your task is to design a demo landing page website for Karo Pitch.
+The goal is to create a modern, clean, and investor-focused homepage that clearly explains the purpose of Karo Pitch and encourages startups to apply.
+You may use any AI website builder tool such as:
+Framer AI
+Durable AI
+Wix AI
+Webflow AI
+Notion AI site builders
+ChatGPT + no-code tools
+Any other AI-assisted design platform
+Only a homepage demo is required.
+
+Requirements
+1. Homepage Design
+Design a landing page that includes the following sections:
+Hero Section
+Include:
+Headline example:
+“Pitch Your Startup to India’s Top Investors.”
+Subtext example:
+A short explanation that Karo Pitch is a platform where founders from across India can pitch their startups and raise funding.
+Include two action buttons:
+Apply to Pitch
+Explore Startups
+
+About Karo Pitch
+Explain:
+What Karo Pitch is
+Why it was created
+The mission to support founders across Bharat
+Example idea:
+“Thousands of founders are building amazing businesses but lack access to investors. Karo Pitch connects these founders with investors through curated pitch events and a discovery platform.”
+
+How It Works
+Create a simple 4-step process:
+Apply with your pitch deck
+Get shortlisted by KaroStartup
+Pitch live to investors
+Raise funding and scale
+Use icons or visual elements.
+
+Who Can Apply
+Categories may include:
+D2C brands
+Consumer startups
+MSMEs
+SaaS startups
+Manufacturing businesses
+Bharat-focused startups
+
+Investors Section
+A placeholder section showing that investors will attend the event.
+Example headline:
+“Meet Investors Looking for the Next Big Startup.”
+
+Featured Startups
+Add a section showing example startup cards (dummy content is fine).
+Each card can include:
+Startup name
+Category
+Short description
+
+About KaroStartup
+Use information from karostartup.com to explain:
+KaroStartup is a startup media platform
+Thousands of startup stories published
+A large founder community
+
+Final Call To Action
+End the page with a strong CTA:
+“Ready to Pitch Your Startup?”
+Buttons:
+Apply Now
+Partner With Us
+
+Design Guidelines
+Your design should focus on:
+clean modern UI
+startup ecosystem vibe
+easy navigation
+mobile friendly layout
+You may also add:
+icons
+animations
+startup themed graphics
+
+Deliverables
+Submit the following:
+Website link (from the AI builder you used)
+Screenshot of homepage
+A short note explaining:
+Which AI tool you used
+Why you designed the page the way you did
+
+Evaluation Criteria
+Your assignment will be evaluated on:
+creativity of design
+clarity of the platform vision
+user experience
+quality of copywriting
+effective use of AI tools
+
+Deadline
+Submit your assignment within 3–4 days from receiving this task.
+
+Note
+This is a demo prototype exercise designed to evaluate:
+your creativity
+ability to work with AI tools
+product thinking
+The best designs may even be considered for the actual Karo Pitch website.
+
+You can send Your Assingment in pdf, wordfile, Video, Drive etc…. ‘
+
+Share the assignment at: business@karostartup.com , Dm: 9315194393, once you submit the assignment 
+
+Reach out to us for any queries 9315194393 .
+
+Want to Know more About us?
+
+karostartup.com
+
+https://www.instagram.com/karo_startup_/
+
+https://www.linkedin.com/company/karo-startup/
+
+https://x.com/karo_startup
+
+https://www.facebook.com/karostartup
+
+https://www.youtube.com/@karostartup/videos
+
+
+
+
+
